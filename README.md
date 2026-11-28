@@ -15,6 +15,14 @@ No paywalls. No fluff. Only things you can actually use today.
 
 Most "AI tool" lists are bloated with paid products and dead links. This one focuses on **free and open-source** software you can run, self-host, or call through a free tier — chat UIs, coding agents, runtimes, image/audio models, vector databases and more. Every entry links to the real project. Star counts are approximate and there to signal maturity, not a ranking.
 
+## How to use this list
+
+1. Jump to a category from the contents below, or use your browser's find (`Ctrl+F`) to search for a tool by name.
+2. Every entry links to the upstream project, so you install and run it from its own README.
+3. Star counts are a rough popularity signal, not a ranking — check the licence and last release before you depend on something.
+
+There is nothing to build here: this repo is a curated Markdown list. To read it locally, clone the repo and open `README.md`; to suggest an addition, open a pull request with one entry in the matching category.
+
 ## Contents
 
 - [💬 Chat Assistants](#chat-assistants)
