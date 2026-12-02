@@ -73,6 +73,7 @@ There is nothing to build here: this repo is a curated Markdown list. To read it
 - **[FoundationAgents/MetaGPT](https://github.com/FoundationAgents/MetaGPT)** `⭐ 71k` — Multi-agent framework that assigns agents roles to build software.
 - **[crewAIInc/crewAI](https://github.com/crewAIInc/crewAI)** `⭐ 60k` — Framework for orchestrating role-playing, collaborative AI agents.
 - **[FlowiseAI/Flowise](https://github.com/FlowiseAI/Flowise)** `⭐ 56k` — Drag-and-drop UI to build AI agents and LLM flows.
+- **[Orkas-AI/Orkas](https://github.com/Orkas-AI/Orkas)** `⭐ 7.7k` — Local-first desktop app that coordinates specialist agents and runs supported coding CLIs alongside them in a shared project workspace.
 
 ## Frameworks and SDKs
 
