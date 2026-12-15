@@ -138,6 +138,7 @@ Hosted services with a **free tier** or **free and open models** — great for p
 - **[Replicate](https://replicate.com)** — Run thousands of community models through a simple API.
 - **[fal.ai](https://fal.ai)** — Fast inference for image, video and audio models.
 - **[Mistral](https://mistral.ai)** — Open-weight models with a free API tier.
+- **[healthvietnam/healthvietnam.com](https://github.com/healthvietnam/healthvietnam.com)** `⭐ 1` — Zero-auth Remote MCP (`https://healthvietnam.com/mcp`), OpenAPI 3.1 medical search API, 16 core browser-private clinical calculators, 5 `SKILL.md` skills, and 15-language health directory with no signup or API key.
 
 ## Contributing
 
