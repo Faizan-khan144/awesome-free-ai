@@ -83,6 +83,7 @@ There is nothing to build here: this repo is a curated Markdown list. To read it
 - **[openai/openai-python](https://github.com/openai/openai-python)** `⭐ 32k` — Official Python library for the OpenAI API.
 - **[vercel/ai](https://github.com/vercel/ai)** `⭐ 27k` — Free open-source toolkit for building AI apps and agents in TypeScript.
 - **[promptfoo/promptfoo](https://github.com/promptfoo/promptfoo)** `⭐ 26k` — Test prompts, agents and RAGs; red-team and compare models with CI/CD integration.
+- **[ai-dashboad/ai-panel](https://github.com/ai-dashboad/ai-panel)** `⭐ 60` — MIT-licensed self-hosted AI API gateway with OpenAI and Anthropic compatibility, key-pool failover, rate limits, and prepaid usage billing.
 
 ## Image Generation
 
